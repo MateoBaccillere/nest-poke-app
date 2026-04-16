@@ -1,5 +1,5 @@
-import { setServers } from 'node:dns';
-setServers(['1.1.1.1', '8.8.8.8']);
+/* import { setServers } from 'node:dns';
+setServers(['1.1.1.1', '8.8.8.8']); */
 import { ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
